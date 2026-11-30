@@ -7,6 +7,6 @@ int main() {
         scanf("%d", &arr[i]);
         sum += arr[i];
     }
-    printf("Sum = %d", sum);
+    printf("Average = %.2f", (float)sum / n);
     return 0;
 }
